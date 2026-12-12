@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+pydentic
+pymysql
+psycopg2-binary
